@@ -1,0 +1,12 @@
+.next/
+node_modules/
+coverage/
+playwright-report/
+test-results/
+.playwright-cli/
+output/
+.env*
+!.env.example
+*.log
+*.tsbuildinfo
+.DS_Store
