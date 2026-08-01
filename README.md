@@ -2,6 +2,8 @@
 
 A production-minded, deterministic support operations console built to demonstrate safe AI interaction patterns without a paid API, secret, or real customer data.
 
+**Live demo:** [ai-support-ops-console.vercel.app](https://ai-support-ops-console.vercel.app)
+
 ![Next.js](https://img.shields.io/badge/Next.js-16.2.11-111111) ![React](https://img.shields.io/badge/React-19.2.7-111111) ![AI SDK](https://img.shields.io/badge/AI_SDK-6.0.239-f04a24) ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6)
 
 ## Product proof
